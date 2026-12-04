@@ -1,5 +1,5 @@
 {
- "key": "db32b0d4",
+ "key": "27ecef33",
  "stars": 2,
  "contributions": 786,
  "repos": 298,
@@ -133,9 +133,13 @@
    {
     "c": 2,
     "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
     "today": true
    },
-   null,
    null
   ]
  ],
