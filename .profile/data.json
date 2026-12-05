@@ -1,17 +1,17 @@
 {
- "key": "3d35735d",
+ "key": "82adc9c5",
  "stars": 2,
  "contributions": 794,
- "repos": 306,
+ "repos": 307,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   57543896
+   57655380
   ],
   [
    "C++",
-   6955618
+   6942840
   ],
   [
    "Python",
@@ -31,7 +31,7 @@
   ],
   [
    "CMake",
-   39006
+   38939
   ]
  ],
  "days": [
@@ -141,7 +141,7 @@
     "today": false
    },
    {
-    "c": 15,
+    "c": 16,
     "day": 5,
     "today": true
    }
@@ -169,6 +169,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MIXLAP",
+   "url": "https://github.com/siapagatau/MIXLAP",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
@@ -1038,15 +1047,6 @@
   {
    "name": "NUSADRO-LAKIR",
    "url": "https://github.com/siapagatau/NUSADRO-LAKIR",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "DTX-FIXPOTSET",
-   "url": "https://github.com/siapagatau/DTX-FIXPOTSET",
    "text": "",
    "fork": false,
    "stars": 0,
