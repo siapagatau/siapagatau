@@ -1,21 +1,25 @@
 {
- "key": "b1bcd161",
+ "key": "cf099c28",
  "stars": 2,
- "contributions": 800,
- "repos": 314,
+ "contributions": 802,
+ "repos": 316,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   57802599
+   57221525
   ],
   [
    "C++",
-   6959510
+   6904837
+  ],
+  [
+   "Java",
+   2142857
   ],
   [
    "Python",
-   629654
+   620872
   ],
   [
    "JavaScript",
@@ -28,10 +32,6 @@
   [
    "Dart",
    39787
-  ],
-  [
-   "CMake",
-   39117
   ]
  ],
  "days": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 1,
+    "c": 5,
     "day": 7,
     "today": true
    },
@@ -149,6 +149,24 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MIKU-BOT-REPO",
+   "url": "https://github.com/siapagatau/MIKU-BOT-REPO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "MIKU-LAUNCHER",
+   "url": "https://github.com/siapagatau/MIKU-LAUNCHER",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
@@ -1013,24 +1031,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "SKIN-DTX-PREMIUM",
-   "url": "https://github.com/siapagatau/SKIN-DTX-PREMIUM",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
-   "name": "DTX-SUP-EVENT",
-   "url": "https://github.com/siapagatau/DTX-SUP-EVENT",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   }
  ]
