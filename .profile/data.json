@@ -1,5 +1,5 @@
 {
- "key": "1bc3da87",
+ "key": "ecf3b3c2",
  "stars": 2,
  "contributions": 802,
  "repos": 316,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "Kotlin",
-   57221525
+   57236767
   ],
   [
    "C++",
@@ -116,12 +116,12 @@
     "today": false
    },
    {
-    "c": 5,
+    "c": 3,
     "day": 7,
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 8,
     "today": true
    },
@@ -132,7 +132,7 @@
   ]
  ],
  "streak": {
-  "current": 6,
+  "current": 7,
   "longest": 15
  },
  "pins": [],
@@ -156,21 +156,21 @@
    "topics": []
   },
   {
-   "name": "MIKU-BOT-REPO",
-   "url": "https://github.com/siapagatau/MIKU-BOT-REPO",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": null,
-   "topics": []
-  },
-  {
    "name": "MIKU-LAUNCHER",
    "url": "https://github.com/siapagatau/MIKU-LAUNCHER",
    "text": "",
    "fork": false,
    "stars": 0,
    "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "MIKU-BOT-REPO",
+   "url": "https://github.com/siapagatau/MIKU-BOT-REPO",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
    "topics": []
   },
   {
