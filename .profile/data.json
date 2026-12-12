@@ -1,13 +1,13 @@
 {
- "key": "a30b6eac",
+ "key": "de2ca7cf",
  "stars": 2,
  "contributions": 802,
- "repos": 317,
+ "repos": 318,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   57236767
+   57145765
   ],
   [
    "C++",
@@ -19,7 +19,7 @@
   ],
   [
    "Python",
-   620872
+   609586
   ],
   [
    "JavaScript",
@@ -138,9 +138,13 @@
    {
     "c": 0,
     "day": 11,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 1,
+    "day": 12,
+    "today": true
+   }
   ]
  ],
  "streak": {
@@ -165,6 +169,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "langcore-live2d-studio",
+   "url": "https://github.com/siapagatau/langcore-live2d-studio",
+   "text": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
    "topics": []
   },
   {
@@ -1034,15 +1047,6 @@
   {
    "name": "MIXDTX-PREMIUM",
    "url": "https://github.com/siapagatau/MIXDTX-PREMIUM",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "VOICE-CHANGER",
-   "url": "https://github.com/siapagatau/VOICE-CHANGER",
    "text": "",
    "fork": false,
    "stars": 0,
