@@ -1,17 +1,21 @@
 {
- "key": "99828f85",
+ "key": "5fa7df68",
  "stars": 2,
- "contributions": 802,
- "repos": 317,
+ "contributions": 804,
+ "repos": 318,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   56956723
+   56842418
   ],
   [
    "C++",
-   6880854
+   6838959
+  ],
+  [
+   "Java",
+   2144166
   ],
   [
    "Python",
@@ -28,10 +32,6 @@
   [
    "Dart",
    39787
-  ],
-  [
-   "CMake",
-   38604
   ]
  ],
  "days": [
@@ -116,11 +116,15 @@
     "today": false
    },
    {
-    "c": 2,
+    "c": 4,
     "day": 14,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 15,
     "today": true
    },
-   null,
    null,
    null,
    null,
@@ -149,6 +153,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MIKU-LAUNCHER",
+   "url": "https://github.com/siapagatau/MIKU-LAUNCHER",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
    "topics": []
   },
   {
@@ -1022,15 +1035,6 @@
    "fork": false,
    "stars": 0,
    "language": null,
-   "topics": []
-  },
-  {
-   "name": "MIXDTX-PREMIUM",
-   "url": "https://github.com/siapagatau/MIXDTX-PREMIUM",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
    "topics": []
   }
  ]
