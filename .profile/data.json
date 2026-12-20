@@ -1,17 +1,17 @@
 {
- "key": "bf2aba8e",
+ "key": "9190dcd2",
  "stars": 3,
- "contributions": 815,
- "repos": 329,
+ "contributions": 816,
+ "repos": 330,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   63380558
+   64179216
   ],
   [
    "C++",
-   7502133
+   7580933
   ],
   [
    "Java",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   520305
+   513431
   ],
   [
    "HTML",
@@ -31,7 +31,7 @@
   ],
   [
    "CMake",
-   40212
+   40658
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 4,
     "day": 20,
     "today": true
    },
@@ -154,6 +154,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MIXJOSGG",
+   "url": "https://github.com/siapagatau/MIXJOSGG",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
@@ -1018,15 +1027,6 @@
    "fork": false,
    "stars": 0,
    "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "MIXDTX-EQSKIN",
-   "url": "https://github.com/siapagatau/MIXDTX-EQSKIN",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Python",
    "topics": []
   }
  ]
