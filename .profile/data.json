@@ -1,17 +1,17 @@
 {
- "key": "3ce9c033",
+ "key": "ac7c8cd",
  "stars": 3,
  "contributions": 829,
- "repos": 343,
+ "repos": 345,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   68671771
+   68899554
   ],
   [
    "C++",
-   8248415
+   8297226
   ],
   [
    "Java",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   548488
+   541050
   ],
   [
    "HTML",
@@ -31,7 +31,7 @@
   ],
   [
    "CMake",
-   41544
+   41364
   ]
  ],
  "days": [
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 4,
     "day": 23,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 5,
+  "current": 6,
   "longest": 15
  },
  "pins": [],
@@ -166,6 +166,24 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "MIXNGAGUS",
+   "url": "https://github.com/siapagatau/MIXNGAGUS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "ANGUSMIX",
+   "url": "https://github.com/siapagatau/ANGUSMIX",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
    "topics": []
   },
   {
@@ -1017,24 +1035,6 @@
   {
    "name": "DTX-ADD-EXPERIMENTAL",
    "url": "https://github.com/siapagatau/DTX-ADD-EXPERIMENTAL",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "DTX-OP-FIX-TES",
-   "url": "https://github.com/siapagatau/DTX-OP-FIX-TES",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "DTX-CHOKEFIX",
-   "url": "https://github.com/siapagatau/DTX-CHOKEFIX",
    "text": "",
    "fork": false,
    "stars": 0,
