@@ -1,17 +1,17 @@
 {
- "key": "de86b830",
+ "key": "e161a3dc",
  "stars": 3,
- "contributions": 805,
- "repos": 347,
+ "contributions": 804,
+ "repos": 348,
  "followers": 1,
  "languages": [
   [
    "Kotlin",
-   68573888
+   68035722
   ],
   [
    "C++",
-   8253617
+   8187739
   ],
   [
    "Java",
@@ -23,7 +23,7 @@
   ],
   [
    "Python",
-   647292
+   649852
   ],
   [
    "HTML",
@@ -31,7 +31,7 @@
   ],
   [
    "CMake",
-   40805
+   40359
   ]
  ],
  "days": [
@@ -111,7 +111,7 @@
   ],
   [
    {
-    "c": 2,
+    "c": 4,
     "day": 27,
     "today": true
    },
@@ -154,6 +154,15 @@
    "fork": false,
    "stars": 1,
    "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "STAGE-LIGHTING-MIXJOS",
+   "url": "https://github.com/siapagatau/STAGE-LIGHTING-MIXJOS",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Python",
    "topics": []
   },
   {
@@ -1014,15 +1023,6 @@
   {
    "name": "DTX-KITES",
    "url": "https://github.com/siapagatau/DTX-KITES",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
-  },
-  {
-   "name": "MIXDTX-ADDPANGGUNG",
-   "url": "https://github.com/siapagatau/MIXDTX-ADDPANGGUNG",
    "text": "",
    "fork": false,
    "stars": 0,
